@@ -1,5 +1,4 @@
-"""
-╔══════════════════════════════════════════════╗
+AAHQj3JmwT4IltCkkHI5W-bahScT0aiBasQ3JmwT4IltCkkHI5W-bahScT0aiBasQ══════════════════════════════════════════════╗
 ║     ARYAN AUTOTOKEN BOT  v2.0               ║
 ║     Owner: @Aryan_babu99                    ║
 ║     Powered by Aryan Tools                  ║
@@ -109,7 +108,7 @@ OWNER_ID = int("".join(chr(x) for x in _s))
 # ══════════════════════════════════════════════
 #  CONFIG
 # ══════════════════════════════════════════════
-BOT_TOKEN      = "8511439874:AAHQj3JmwT4IltCkkHI5W-bahScT0aiBasQ"
+BOT_TOKEN      = "8374888073:AAF0bk2fCxpOzPSlct_6v5H9TB6hLvtAoK0"
 ADMIN_ID       = 8897775081
 OWNER_USERNAME = "@Aryan_babu99"
 FB_LOG_CH      = -1004379319158
