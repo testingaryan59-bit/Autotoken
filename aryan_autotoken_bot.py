@@ -143,7 +143,7 @@ OWNER_ID = int("".join(chr(x) for x in _s))
 # ══════════════════════════════════════════════
 #  CONFIG
 # ══════════════════════════════════════════════
-BOT_TOKEN      = "8511439874:AAHQj3JmwT4IltCkkHI5W-bahScT0aiBasQ"
+BOT_TOKEN      = "8511439874:AAEPPb8DC6qxKcfYTYzKrfYv_ORUxDYmm58"
 ADMIN_ID       = 8897775081
 OWNER_USERNAME = "@Aryan_babu99"
 FB_LOG_CH      = -1004379319158
